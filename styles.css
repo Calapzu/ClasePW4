@@ -1,0 +1,65 @@
+
+.cuadro{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    border: 2px solid black;
+}
+
+#container{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ccc;
+    gap: 20px;
+}
+
+header{
+    width: 100vw;
+    height: 150px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*#dos{
+    background-color: red;
+    position: relative;
+    top: 100px;
+    left: 120px;
+}*/
+
+/*#uno{
+    background-color: red;
+    position: absolute;
+    top: 100px;
+    left: 120px;
+}*/
+
+/*#tres{
+    background-color: red;
+    position: fixed;
+    top: 100px;
+    left: 120px;
+}*/
+
+#tres{
+    background-color: red;
+    position: sticky;
+    top: 100px;
+    left: 120px;
+}
+
+footer{
+    height: 800px;
+    background-color: blue;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
